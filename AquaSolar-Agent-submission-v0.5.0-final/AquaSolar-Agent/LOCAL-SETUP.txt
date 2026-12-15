@@ -1,0 +1,38 @@
+AquaSolar Agent 0.5.0 - setup notes
+
+Quick start (any Windows 10/11 PC): see SUBMISSION-README.md.
+- Start the app (AquaSolar.exe on the demo laptop, or Start Agent.cmd elsewhere).
+- The Research workspace works with no model and no key.
+- For Chat, click "API key" at the bottom of the chat sidebar, paste a DeepSeek or
+  Claude API key and click "Save key". Keys starting with sk-ant- use Claude
+  (claude-sonnet-5-5); any other key uses DeepSeek (deepseek-flash). The key is saved
+  only in cloud-api-key.txt in this folder. Never share or package that file.
+
+Optional local model (offline chat, demo laptop only)
+Without a key, Chat can use Qwen3 4B Q4_K_M served by the official llama.cpp Windows
+CPU runtime (b13171). This needs about 2.5 GB of model files and is several minutes
+per answer on a CPU-only laptop. It is NOT included in the submission package.
+Runtime layout (recorded in runtime-location.json):
+  llama/llama-server.exe     official llama.cpp runtime
+  models/blobs               Qwen3 4B Q4_K_M weights
+  model-api-key.txt          locally generated server credential; never distribute
+Local data (never distributed):
+  webview-profile            local UI state
+  data/chats                 conversation history
+  data/chat-searches         source-linked map searches
+  data/runs                  saved assessments, reports and hourly CSV files
+
+Agent limits
+Tools: search_waters, assess_water, assess_hydro_hybrid, list_assessments,
+get_assessment, respond_to_user. The model cannot run shell commands or read
+arbitrary files or URLs. At most 8 model rounds and 4 tool calls per round; Stop
+takes effect after an in-flight call returns. The tools refuse a capacity or energy
+target the user did not give, so the agent asks instead of assuming one.
+Conversations keep the last 4 complete turns in model context.
+
+Data limitations: OpenStreetMap outlines only; no satellite shorelines, bathymetry,
+permits or grid data. Chat searches a small window around the first geocoder match.
+Results are screening scenarios, never construction approval.
+
+Open-source components: Qwen3 4B, llama.cpp, pywebview, Leaflet, pvlib, PyProj,
+Shapely, pandas, NumPy. Data: OpenStreetMap (ODbL), NASA POWER, JRC PVGIS, Crossref.

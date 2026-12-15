@@ -1,0 +1,1618 @@
+{
+  "Research workspace": {
+    "zh": "研究工作台",
+    "ms": "Ruang kerja penyelidikan"
+  },
+  "Assessment results": {
+    "zh": "评估结果",
+    "ms": "Hasil penilaian"
+  },
+  "Evidence & assumptions": {
+    "zh": "证据与假设",
+    "ms": "Bukti dan andaian"
+  },
+  "FLOATING SOLAR RESEARCH": {
+    "zh": "漂浮式光伏研究",
+    "ms": "PENYELIDIKAN SOLAR TERAPUNG"
+  },
+  "WORKSPACE": {
+    "zh": "工作空间",
+    "ms": "RUANG KERJA"
+  },
+  "Local research prototype": {
+    "zh": "本地研究原型",
+    "ms": "Prototaip penyelidikan tempatan"
+  },
+  "Version 0.1 · English interface": {
+    "zh": "版本 0.2 · 三语界面",
+    "ms": "Versi 0.2 · Antara muka tiga bahasa"
+  },
+  "Scientific tools. Traceable decisions.": {
+    "zh": "科学工具，可追溯的决策。",
+    "ms": "Alat saintifik. Keputusan boleh dijejaki."
+  },
+  "Research /": {
+    "zh": "研究 /",
+    "ms": "Penyelidikan /"
+  },
+  "New assessment": {
+    "zh": "新建评估",
+    "ms": "Penilaian baharu"
+  },
+  "Evidence ledger": {
+    "zh": "证据台账",
+    "ms": "Daftar bukti"
+  },
+  "LOCAL WORKSPACE": {
+    "zh": "本地工作空间",
+    "ms": "RUANG KERJA TEMPATAN"
+  },
+  "AQUASOLAR RESEARCH AGENT": {
+    "zh": "AQUASOLAR 研究智能体",
+    "ms": "AGEN PENYELIDIKAN AQUASOLAR"
+  },
+  "Find potential.": {
+    "zh": "发现潜力。",
+    "ms": "Terokai potensi."
+  },
+  "Understand the evidence.": {
+    "zh": "理解证据。",
+    "ms": "Fahami bukti."
+  },
+  "Explore inland water bodies for floating photovoltaics.": {
+    "zh": "探索内陆水体的漂浮式光伏潜力。",
+    "ms": "Terokai badan air pedalaman untuk fotovolta terapung."
+  },
+  "From a research question to a transparent preliminary assessment.": {
+    "zh": "从研究问题出发，形成透明的初步评估。",
+    "ms": "Daripada soalan penyelidikan kepada penilaian awal yang telus."
+  },
+  "INLAND WATER · SOLAR ENERGY": {
+    "zh": "内陆水体 · 太阳能",
+    "ms": "AIR PEDALAMAN · TENAGA SOLAR"
+  },
+  "Preliminary research only. Unknown legal, environmental, engineering or grid conditions remain": {
+    "zh": "仅供初步研究。法规、环境、工程或电网条件不明时，仍须",
+    "ms": "Untuk penyelidikan awal sahaja. Keadaan undang-undang, alam sekitar, kejuruteraan atau grid yang tidak diketahui masih"
+  },
+  "needs review": {
+    "zh": "待核验",
+    "ms": "perlu disemak"
+  },
+  "Start an assessment": {
+    "zh": "开始评估",
+    "ms": "Mulakan penilaian"
+  },
+  "MODE A / B": {
+    "zh": "模式 A / B",
+    "ms": "MOD A / B"
+  },
+  "Your research question": {
+    "zh": "你的研究问题",
+    "ms": "Soalan penyelidikan anda"
+  },
+  "Compare floating solar opportunities in this study window, or find sites for a 50 MWp project.": {
+    "zh": "比较此范围内的漂浮式光伏潜力，或为 50 MWp 项目寻找候选场址。",
+    "ms": "Bandingkan potensi solar terapung dalam kawasan ini, atau cari tapak untuk projek 50 MWp."
+  },
+  "Country": {
+    "zh": "国家",
+    "ms": "Negara"
+  },
+  "Malaysia": {
+    "zh": "马来西亚",
+    "ms": "Malaysia"
+  },
+  "China": {
+    "zh": "中国",
+    "ms": "China"
+  },
+  "Assessment mode": {
+    "zh": "评估模式",
+    "ms": "Mod penilaian"
+  },
+  "A · Regional potential": {
+    "zh": "A · 区域潜力",
+    "ms": "A · Potensi wilayah"
+  },
+  "B · Fixed project capacity": {
+    "zh": "B · 指定项目容量",
+    "ms": "B · Kapasiti projek tetap"
+  },
+  "Detect from question": {
+    "zh": "从问题中识别",
+    "ms": "Kenal pasti daripada soalan"
+  },
+  "Study window label": {
+    "zh": "研究范围名称",
+    "ms": "Nama kawasan kajian"
+  },
+  "Target capacity · MWp DC": {
+    "zh": "目标容量 · MWp 直流",
+    "ms": "Kapasiti sasaran · MWp DC"
+  },
+  "Study bounds · WGS84": {
+    "zh": "研究边界 · WGS84",
+    "ms": "Sempadan kajian · WGS84"
+  },
+  "South": {
+    "zh": "南",
+    "ms": "Selatan"
+  },
+  "West": {
+    "zh": "西",
+    "ms": "Barat"
+  },
+  "North": {
+    "zh": "北",
+    "ms": "Utara"
+  },
+  "East": {
+    "zh": "东",
+    "ms": "Timur"
+  },
+  "South latitude": {
+    "zh": "南侧纬度",
+    "ms": "Latitud selatan"
+  },
+  "West longitude": {
+    "zh": "西侧经度",
+    "ms": "Longitud barat"
+  },
+  "North latitude": {
+    "zh": "北侧纬度",
+    "ms": "Latitud utara"
+  },
+  "East longitude": {
+    "zh": "东侧经度",
+    "ms": "Longitud timur"
+  },
+  "A rectangular research window, not an administrative boundary. Maximum 1° per side. Country-wide discovery is not yet supported.": {
+    "zh": "这是矩形研究范围，并非行政边界。每边最大 1°，暂不支持全国范围检索。",
+    "ms": "Kawasan kajian berbentuk segi empat, bukan sempadan pentadbiran. Maksimum 1° setiap sisi. Carian seluruh negara belum disokong."
+  },
+  "Water data": {
+    "zh": "水体数据",
+    "ms": "Data badan air"
+  },
+  "Public OSM discovery": {
+    "zh": "检索公开 OSM 数据",
+    "ms": "Carian OSM awam"
+  },
+  "Import licensed GeoJSON": {
+    "zh": "导入已获授权的 GeoJSON",
+    "ms": "Import GeoJSON berlesen"
+  },
+  "Synthetic offline demonstration": {
+    "zh": "离线模拟演示",
+    "ms": "Demonstrasi sintetik luar talian"
+  },
+  "Hourly assessment budget": {
+    "zh": "逐小时评估数量上限",
+    "ms": "Had calon untuk penilaian setiap jam"
+  },
+  "1 candidate": {
+    "zh": "1 个候选点",
+    "ms": "1 calon"
+  },
+  "3 candidates": {
+    "zh": "3 个候选点",
+    "ms": "3 calon"
+  },
+  "6 candidates": {
+    "zh": "6 个候选点",
+    "ms": "6 calon"
+  },
+  "GeoJSON FeatureCollection · max 4 MB": {
+    "zh": "GeoJSON 要素集合 · 最大 4 MB",
+    "ms": "FeatureCollection GeoJSON · maksimum 4 MB"
+  },
+  "Scenario assumptions": {
+    "zh": "情景假设",
+    "ms": "Andaian senario"
+  },
+  "Review before running": {
+    "zh": "运行前请检查",
+    "ms": "Semak sebelum menjalankan"
+  },
+  "These are illustrative assumptions, not safe limits or measured project values. No extra FPV cooling gain is added.": {
+    "zh": "这些是示例假设，并非安全限值或项目实测值。不额外添加漂浮式光伏冷却增益。",
+    "ms": "Ini ialah andaian ilustrasi, bukan had keselamatan atau nilai projek yang diukur. Tiada tambahan keuntungan penyejukan FPV."
+  },
+  "Weather year": {
+    "zh": "气象年份",
+    "ms": "Tahun data cuaca"
+  },
+  "Economic scenario": {
+    "zh": "经济情景",
+    "ms": "Senario ekonomi"
+  },
+  "Optional": {
+    "zh": "可选",
+    "ms": "Pilihan"
+  },
+  "Include a user-defined economic scenario": {
+    "zh": "加入用户自定义的经济情景",
+    "ms": "Sertakan senario ekonomi yang ditentukan pengguna"
+  },
+  "Full export assumed. Grid feasibility is unknown. Costs must include connection CAPEX; no cost defaults are supplied.": {
+    "zh": "假设电量全部上网，但并网可行性尚未确认。成本须包含并网投资；系统不提供默认成本。",
+    "ms": "Andaian semua tenaga dieksport. Kebolehlaksanaan grid belum diketahui. Kos mesti merangkumi CAPEX sambungan; tiada kos lalai disediakan."
+  },
+  "Currency": {
+    "zh": "货币",
+    "ms": "Mata wang"
+  },
+  "CAPEX / kWp": {
+    "zh": "初始投资 / kWp",
+    "ms": "CAPEX / kWp"
+  },
+  "OPEX / kWp / year": {
+    "zh": "运维成本 / kWp / 年",
+    "ms": "OPEX / kWp / tahun"
+  },
+  "Electricity price / kWh": {
+    "zh": "电价 / kWh",
+    "ms": "Harga elektrik / kWh"
+  },
+  "Discount rate · fraction": {
+    "zh": "折现率 · 小数",
+    "ms": "Kadar diskaun · pecahan"
+  },
+  "Lifetime · years": {
+    "zh": "寿命 · 年",
+    "ms": "Jangka hayat · tahun"
+  },
+  "Annual degradation · fraction": {
+    "zh": "年衰减率 · 小数",
+    "ms": "Kemerosotan tahunan · pecahan"
+  },
+  "Agent planner": {
+    "zh": "智能体规划器",
+    "ms": "Perancang ejen"
+  },
+  "Local model optional": {
+    "zh": "本地模型可选",
+    "ms": "Model tempatan pilihan"
+  },
+  "Planning engine": {
+    "zh": "规划引擎",
+    "ms": "Enjin perancangan"
+  },
+  "Adaptive tool orchestrator · no LLM": {
+    "zh": "自适应工具编排 · 无大模型",
+    "ms": "Penyelaras alat adaptif · tanpa LLM"
+  },
+  "Local Ollama model + scientific tools": {
+    "zh": "本地 Ollama 模型 + 科学工具",
+    "ms": "Model Ollama tempatan + alat saintifik"
+  },
+  "Already installed Ollama model": {
+    "zh": "已安装的 Ollama 模型",
+    "ms": "Model Ollama yang telah dipasang"
+  },
+  "No model download or paid API call occurs. If unavailable, the tool orchestrator continues and records the fallback.": {
+    "zh": "不会下载模型或调用付费 API。模型不可用时，工具编排器将继续运行并记录回退。",
+    "ms": "Tiada muat turun model atau panggilan API berbayar. Jika model tidak tersedia, penyelaras alat meneruskan tugas dan merekodkan kaedah gantian."
+  },
+  "I have reviewed the assumptions and understand that results are preliminary scenarios, not construction approval.": {
+    "zh": "我已检查假设，并理解结果仅为初步情景，不代表建设批准。",
+    "ms": "Saya telah menyemak andaian dan memahami bahawa hasil ialah senario awal, bukan kelulusan pembinaan."
+  },
+  "Run assessment": {
+    "zh": "运行评估",
+    "ms": "Jalankan penilaian"
+  },
+  "Try synthetic demo": {
+    "zh": "体验模拟演示",
+    "ms": "Cuba demo sintetik"
+  },
+  "Agent activity": {
+    "zh": "智能体活动",
+    "ms": "Aktiviti ejen"
+  },
+  "READY": {
+    "zh": "就绪",
+    "ms": "SEDIA"
+  },
+  "RUNNING": {
+    "zh": "运行中",
+    "ms": "SEDANG BERJALAN"
+  },
+  "COMPLETE": {
+    "zh": "已完成",
+    "ms": "SELESAI"
+  },
+  "PARTIAL": {
+    "zh": "部分完成",
+    "ms": "SEBAHAGIAN SELESAI"
+  },
+  "FAILED": {
+    "zh": "失败",
+    "ms": "GAGAL"
+  },
+  "CANCELLED": {
+    "zh": "已取消",
+    "ms": "DIBATALKAN"
+  },
+  "Observe decisions, tools and evidence gaps as the agent works.": {
+    "zh": "查看智能体运行时的决策、工具调用和证据缺口。",
+    "ms": "Lihat keputusan, alat dan jurang bukti semasa ejen bekerja."
+  },
+  "Your research starts here.": {
+    "zh": "你的研究从这里开始。",
+    "ms": "Penyelidikan anda bermula di sini."
+  },
+  "Plan · Discover · Screen · Calculate · Report": {
+    "zh": "规划 · 发现 · 筛选 · 计算 · 报告",
+    "ms": "Rancang · Cari · Saring · Kira · Lapor"
+  },
+  "Cancel run": {
+    "zh": "取消运行",
+    "ms": "Batalkan proses"
+  },
+  "View assessment": {
+    "zh": "查看评估",
+    "ms": "Lihat penilaian"
+  },
+  "What this version can do": {
+    "zh": "此版本的功能",
+    "ms": "Keupayaan versi ini"
+  },
+  "Bounded OSM discovery or GeoJSON import, ellipsoidal water area, capacity scenarios, hourly pvlib simulation, evidence trails and reports.": {
+    "zh": "范围内 OSM 检索或 GeoJSON 导入、椭球面水域面积计算、容量情景、逐小时 pvlib 模拟、证据记录及报告。",
+    "ms": "Carian OSM dalam sempadan atau import GeoJSON, luas air pada elipsoid, senario kapasiti, simulasi pvlib setiap jam, rekod bukti dan laporan."
+  },
+  "Critical unknowns are never promoted into approved sites. Full GIS-MCDA and engineering design are future modules.": {
+    "zh": "关键条件未知的场址不会被标为已批准。完整 GIS-MCDA 和工程设计属于后续模块。",
+    "ms": "Tapak dengan maklumat kritikal yang tidak diketahui tidak dianggap diluluskan. GIS-MCDA lengkap dan reka bentuk kejuruteraan ialah modul masa hadapan."
+  },
+  "Recent assessments": {
+    "zh": "最近评估",
+    "ms": "Penilaian terkini"
+  },
+  "No saved assessments yet.": {
+    "zh": "暂无已保存的评估。",
+    "ms": "Belum ada penilaian tersimpan."
+  },
+  "ASSESSMENT WORKSPACE": {
+    "zh": "评估工作空间",
+    "ms": "RUANG KERJA PENILAIAN"
+  },
+  "Results with context.": {
+    "zh": "有依据的结果。",
+    "ms": "Hasil dalam konteks."
+  },
+  "Run an assessment to explore its evidence.": {
+    "zh": "运行评估以查看证据。",
+    "ms": "Jalankan penilaian untuk meneliti buktinya."
+  },
+  "Your water-body map, candidate comparisons and energy charts will appear here.": {
+    "zh": "水体地图、候选点比较和发电量图表将在此显示。",
+    "ms": "Peta badan air, perbandingan calon dan carta tenaga akan dipaparkan di sini."
+  },
+  "Water-body study map": {
+    "zh": "水体研究地图",
+    "ms": "Peta kajian badan air"
+  },
+  "Geographic sketch of source boundaries; no basemap or inferred infrastructure. Click a water body to inspect it.": {
+    "zh": "按来源边界绘制的地理示意图，不含底图或推测的基础设施。点击水体查看详情。",
+    "ms": "Lakaran geografi sempadan sumber; tiada peta asas atau infrastruktur andaian. Klik badan air untuk melihat butiran."
+  },
+  "Desktop evidence supplied": {
+    "zh": "已提供桌面研究证据",
+    "ms": "Bukti kajian meja disediakan"
+  },
+  "Needs review": {
+    "zh": "待核验",
+    "ms": "Perlu disemak"
+  },
+  "Excluded": {
+    "zh": "已排除",
+    "ms": "Dikecualikan"
+  },
+  "Inspect a water body": {
+    "zh": "查看水体",
+    "ms": "Periksa badan air"
+  },
+  "Select a polygon or a row below.": {
+    "zh": "选择一个多边形或下方表格行。",
+    "ms": "Pilih poligon atau baris di bawah."
+  },
+  "Candidate comparison": {
+    "zh": "候选点比较",
+    "ms": "Perbandingan calon"
+  },
+  "Water body": {
+    "zh": "水体",
+    "ms": "Badan air"
+  },
+  "Status": {
+    "zh": "状态",
+    "ms": "Status"
+  },
+  "Area · ha": {
+    "zh": "面积 · 公顷",
+    "ms": "Luas · ha"
+  },
+  "Scenario · MWp": {
+    "zh": "情景容量 · MWp",
+    "ms": "Senario · MWp"
+  },
+  "AC energy · MWh/y": {
+    "zh": "交流电量 · MWh/年",
+    "ms": "Tenaga AC · MWh/tahun"
+  },
+  "Monthly modeled AC energy": {
+    "zh": "月度模拟交流发电量",
+    "ms": "Tenaga AC bulanan yang dimodelkan"
+  },
+  "Pre-grid output. Different sites may have different scenario capacities in Mode A.": {
+    "zh": "并网前输出。模式 A 中不同场址的情景容量可能不同。",
+    "ms": "Output sebelum grid. Kapasiti senario mungkin berbeza antara tapak dalam Mod A."
+  },
+  "AUDITABLE RESEARCH": {
+    "zh": "可审计的研究",
+    "ms": "PENYELIDIKAN BOLEH DIAUDIT"
+  },
+  "Evidence, not guesswork.": {
+    "zh": "以证据支撑判断。",
+    "ms": "Penilaian berasaskan bukti."
+  },
+  "Sources, limitations and every assumption travel with the result.": {
+    "zh": "结果附带数据来源、局限性及全部假设。",
+    "ms": "Sumber, batasan dan setiap andaian disertakan bersama hasil."
+  },
+  "Complete an assessment to inspect its evidence ledger.": {
+    "zh": "完成评估后可查看证据台账。",
+    "ms": "Lengkapkan penilaian untuk melihat daftar buktinya."
+  },
+  "AquaSolar AI · Desktop feasibility research · No investment or engineering certification": {
+    "zh": "AquaSolar AI · 桌面可行性研究 · 不构成投资或工程认证",
+    "ms": "AquaSolar AI · Kajian kebolehlaksanaan meja · Bukan pensijilan pelaburan atau kejuruteraan"
+  },
+  "FPV footprint / eligible area · fraction": {
+    "zh": "光伏占地 / 可用面积 · 比例",
+    "ms": "Tapak FPV / luas layak · pecahan"
+  },
+  "Nameplate density · Wp/m² footprint": {
+    "zh": "额定功率密度 · Wp/m² 占地",
+    "ms": "Ketumpatan kuasa terkadar · Wp/m² tapak"
+  },
+  "Unverified eligible area / mapped area": {
+    "zh": "未核验可用面积 / 测绘面积",
+    "ms": "Luas layak belum disahkan / luas dipetakan"
+  },
+  "Tilt · degrees": {
+    "zh": "倾角 · 度",
+    "ms": "Sudut kecondongan · darjah"
+  },
+  "Azimuth · degrees clockwise from north": {
+    "zh": "方位角 · 从北顺时针（度）",
+    "ms": "Azimut · darjah mengikut arah jam dari utara"
+  },
+  "Albedo · fraction": {
+    "zh": "反照率 · 小数",
+    "ms": "Albedo · pecahan"
+  },
+  "Faiman U0 · W/m²/K": {
+    "zh": "Faiman U0 · W/m²/K",
+    "ms": "Faiman U0 · W/m²/K"
+  },
+  "Faiman U1 · W/m²/K per m/s": {
+    "zh": "Faiman U1 · W/m²/K 每 m/s",
+    "ms": "Faiman U1 · W/m²/K per m/s"
+  },
+  "Power temperature coefficient · 1/°C": {
+    "zh": "功率温度系数 · 1/°C",
+    "ms": "Pekali suhu kuasa · 1/°C"
+  },
+  "DC system losses · %": {
+    "zh": "直流系统损耗 · %",
+    "ms": "Kehilangan sistem DC · %"
+  },
+  "DC / AC nameplate ratio": {
+    "zh": "直流 / 交流额定容量比",
+    "ms": "Nisbah kapasiti terkadar DC / AC"
+  },
+  "Nominal inverter efficiency": {
+    "zh": "逆变器额定效率",
+    "ms": "Kecekapan nominal penyongsang"
+  },
+  "Request failed": {
+    "zh": "请求失败",
+    "ms": "Permintaan gagal"
+  },
+  "GeoJSON exceeds 4 MB": {
+    "zh": "GeoJSON 超过 4 MB",
+    "ms": "GeoJSON melebihi 4 MB"
+  },
+  "Synthetic demo selected. Review the labeled assumptions and tick the acknowledgment, then run.": {
+    "zh": "已选择模拟演示。请检查标明的假设，勾选确认后运行。",
+    "ms": "Demo sintetik dipilih. Semak andaian, tandakan pengakuan, kemudian jalankan."
+  },
+  "Explore scenario capacity in this synthetic study window.": {
+    "zh": "探索此模拟研究范围的情景容量。",
+    "ms": "Terokai kapasiti senario dalam kawasan kajian sintetik ini."
+  },
+  "Complete all economic scenario fields or disable economics": {
+    "zh": "请填写全部经济情景字段，或关闭经济分析",
+    "ms": "Lengkapkan semua medan senario ekonomi atau nyahaktifkan ekonomi"
+  },
+  "Cancellation requested. An in-flight provider request may take up to its timeout to finish.": {
+    "zh": "已请求取消。正在进行的数据请求可能需要等待超时后结束。",
+    "ms": "Pembatalan diminta. Permintaan data yang sedang berjalan mungkin perlu menunggu sehingga tamat masa."
+  },
+  "SYNTHETIC DEMO — All sites and weather are invented test fixtures. These results describe no real location.": {
+    "zh": "模拟演示 — 所有场址和气象数据均为虚构测试数据，结果不对应真实地点。",
+    "ms": "DEMO SINTETIK — Semua tapak dan cuaca ialah data ujian rekaan. Hasil ini tidak mewakili lokasi sebenar."
+  },
+  "Investigation priorities are not construction recommendations. Critical unknowns remain unresolved.": {
+    "zh": "调查优先级并非建设建议。关键未知条件仍未解决。",
+    "ms": "Keutamaan penyiasatan bukan cadangan pembinaan. Maklumat kritikal masih belum diketahui."
+  },
+  "Report · MD": {
+    "zh": "报告 · MD（英文原稿）",
+    "ms": "Laporan · MD (asal bahasa Inggeris)"
+  },
+  "Site data · CSV": {
+    "zh": "场址数据 · CSV",
+    "ms": "Data tapak · CSV"
+  },
+  "Full audit · JSON": {
+    "zh": "完整审计 · JSON",
+    "ms": "Audit lengkap · JSON"
+  },
+  "Mapped water bodies": {
+    "zh": "已测绘水体",
+    "ms": "Badan air dipetakan"
+  },
+  "Within declared source coverage": {
+    "zh": "在声明的数据覆盖范围内",
+    "ms": "Dalam liputan sumber yang dinyatakan"
+  },
+  "Need verification": {
+    "zh": "待核验",
+    "ms": "Perlu pengesahan"
+  },
+  "Missing critical evidence": {
+    "zh": "缺少关键证据",
+    "ms": "Bukti kritikal tiada"
+  },
+  "Declared restriction or area gate": {
+    "zh": "已声明限制或面积约束",
+    "ms": "Sekatan yang dinyatakan atau syarat keluasan"
+  },
+  "Hourly scenarios": {
+    "zh": "逐小时情景",
+    "ms": "Senario setiap jam"
+  },
+  "Complete year; pre-grid AC": {
+    "zh": "完整年度；并网前交流输出",
+    "ms": "Tahun penuh; AC sebelum grid"
+  },
+  "Investigation order: scenario capacity": {
+    "zh": "调查排序：情景容量",
+    "ms": "Susunan penyiasatan: kapasiti senario"
+  },
+  "Only modeled sites receive energy priorities": {
+    "zh": "仅对成功模拟的场址进行发电量排序",
+    "ms": "Hanya tapak yang dimodelkan diberi keutamaan tenaga"
+  },
+  "Not prioritized": {
+    "zh": "未列入优先调查",
+    "ms": "Tidak diutamakan"
+  },
+  "desktop eligible": {
+    "zh": "桌面筛选条件满足",
+    "ms": "Layak dalam saringan meja"
+  },
+  "excluded": {
+    "zh": "已排除",
+    "ms": "dikecualikan"
+  },
+  "No usable water bodies": {
+    "zh": "暂无可用水体",
+    "ms": "Tiada badan air yang boleh digunakan"
+  },
+  "Inspect the evidence ledger and import licensed GeoJSON or retry a different window.": {
+    "zh": "请查看证据台账，导入已授权 GeoJSON，或更换研究范围重试。",
+    "ms": "Semak daftar bukti dan import GeoJSON berlesen atau cuba kawasan lain."
+  },
+  "Mapped water area": {
+    "zh": "测绘水面面积",
+    "ms": "Luas air dipetakan"
+  },
+  "Scenario project": {
+    "zh": "情景项目容量",
+    "ms": "Kapasiti projek senario"
+  },
+  "AC energy / year": {
+    "zh": "年交流发电量",
+    "ms": "Tenaga AC / tahun"
+  },
+  "Specific yield": {
+    "zh": "单位容量发电量",
+    "ms": "Hasil tenaga khusus"
+  },
+  "No verified grid-delivered energy.": {
+    "zh": "尚无核验后的上网电量。",
+    "ms": "Tenaga yang dihantar ke grid belum disahkan."
+  },
+  "User-declared evidence; not independently verified": {
+    "zh": "用户声明的证据，未经独立核验",
+    "ms": "Bukti diisytiharkan pengguna; belum disahkan secara bebas"
+  },
+  "Full export assumption; not a bankable forecast.": {
+    "zh": "假设电量全部上网，不是可用于融资的预测。",
+    "ms": "Andaian eksport penuh; bukan ramalan untuk pembiayaan."
+  },
+  "Hourly modeled output · CSV": {
+    "zh": "逐小时模拟输出 · CSV",
+    "ms": "Output model setiap jam · CSV"
+  },
+  "No complete hourly solar result. Missing data is not replaced with invented energy.": {
+    "zh": "暂无完整逐小时发电结果。不会用虚构发电量填补缺失数据。",
+    "ms": "Tiada hasil solar setiap jam yang lengkap. Data yang hilang tidak digantikan dengan tenaga rekaan."
+  },
+  "Local model plan": {
+    "zh": "本地模型计划",
+    "ms": "Pelan model tempatan"
+  },
+  "Limitations and missing evidence": {
+    "zh": "局限性与缺失证据",
+    "ms": "Batasan dan bukti yang tiada"
+  },
+  "Acknowledged by the user for this run. These values are not site measurements or approved engineering limits.": {
+    "zh": "这些假设已由用户在本次运行中确认，并非现场实测值或获批工程限值。",
+    "ms": "Diakui pengguna untuk proses ini. Nilai ini bukan ukuran tapak atau had kejuruteraan yang diluluskan."
+  },
+  "Data source ledger": {
+    "zh": "数据来源台账",
+    "ms": "Daftar sumber data"
+  },
+  "Original request": {
+    "zh": "原始请求",
+    "ms": "Permintaan asal"
+  },
+  "Investigation priority": {
+    "zh": "调查优先级",
+    "ms": "Keutamaan penyiasatan"
+  },
+  "Method references": {
+    "zh": "方法参考文献",
+    "ms": "Rujukan kaedah"
+  },
+  "Discovered literature": {
+    "zh": "检索到的文献",
+    "ms": "Literatur ditemui"
+  },
+  "Metadata only. No full-text review or parameter adoption; correction/retraction clearance remains incomplete.": {
+    "zh": "仅含元数据。未审阅全文或采纳参数，勘误及撤稿核查尚未完成。",
+    "ms": "Metadata sahaja. Tiada semakan teks penuh atau penggunaan parameter; semakan pembetulan/penarikan balik belum lengkap."
+  },
+  "No live literature search in this run.": {
+    "zh": "本次运行未进行在线文献检索。",
+    "ms": "Tiada carian literatur dalam talian dalam proses ini."
+  },
+  "Adaptive structured tool orchestrator (no LLM)": {
+    "zh": "自适应结构化工具编排器（无大模型）",
+    "ms": "Penyelaras alat berstruktur adaptif (tanpa LLM)"
+  },
+  "Declared eligible area": {
+    "zh": "声明的可用面积",
+    "ms": "Luas layak yang diisytiharkan"
+  },
+  "Assumed eligible fraction of total mapped area": {
+    "zh": "测绘总面积的假设可用比例",
+    "ms": "Pecahan layak yang diandaikan daripada jumlah luas dipetakan"
+  },
+  "Simulated Data": {
+    "zh": "模拟数据",
+    "ms": "Data simulasi"
+  },
+  "Estimated Data": {
+    "zh": "估算数据",
+    "ms": "Data anggaran"
+  },
+  "Proxy Data": {
+    "zh": "代理数据",
+    "ms": "Data proksi"
+  },
+  "Synthetic demonstration": {
+    "zh": "模拟演示",
+    "ms": "Demonstrasi sintetik"
+  },
+  "Project-generated": {
+    "zh": "项目生成",
+    "ms": "Dijana projek"
+  },
+  "Plan": {
+    "zh": "规划",
+    "ms": "Rancang"
+  },
+  "Discover water": {
+    "zh": "发现水体",
+    "ms": "Cari badan air"
+  },
+  "Screen": {
+    "zh": "筛选",
+    "ms": "Saring"
+  },
+  "Solar analysis": {
+    "zh": "发电分析",
+    "ms": "Analisis solar"
+  },
+  "Literature": {
+    "zh": "文献",
+    "ms": "Literatur"
+  },
+  "Replan": {
+    "zh": "调整计划",
+    "ms": "Rancang semula"
+  },
+  "Report": {
+    "zh": "报告",
+    "ms": "Laporan"
+  },
+  "Cancelled": {
+    "zh": "已取消",
+    "ms": "Dibatalkan"
+  },
+  "Failed": {
+    "zh": "失败",
+    "ms": "Gagal"
+  },
+  "Local planner": {
+    "zh": "本地规划器",
+    "ms": "Perancang tempatan"
+  },
+  "Querying OSM closed water polygons in the selected study window": {
+    "zh": "正在查询研究范围内的 OSM 闭合水体边界",
+    "ms": "Mencari poligon air tertutup OSM dalam kawasan kajian"
+  },
+  "Requesting complete UTC hourly weather": {
+    "zh": "正在请求完整 UTC 逐小时气象数据",
+    "ms": "Meminta data cuaca UTC setiap jam yang lengkap"
+  },
+  "Searching Crossref metadata; no automatic parameter adoption": {
+    "zh": "正在检索 Crossref 元数据；不会自动采纳参数",
+    "ms": "Mencari metadata Crossref; tiada penggunaan parameter automatik"
+  },
+  "Preparing evidence-linked report; unresolved sites are not construction recommendations": {
+    "zh": "正在生成关联证据的报告；未解决关键条件的场址不作为建设建议",
+    "ms": "Menyediakan laporan dengan bukti; tapak belum disahkan bukan cadangan pembinaan"
+  },
+  "Cancelled by user; no final report issued": {
+    "zh": "用户已取消；未生成最终报告",
+    "ms": "Dibatalkan pengguna; tiada laporan akhir dikeluarkan"
+  },
+  "Water source failed; stop dependent site calculations and return a data-gap report": {
+    "zh": "水体数据源失败；停止依赖该数据的计算并返回数据缺口报告",
+    "ms": "Sumber air gagal; hentikan pengiraan bergantung dan hasilkan laporan jurang data"
+  },
+  "Local LLM unavailable; continue with structured planning": {
+    "zh": "本地大模型不可用；继续使用结构化规划",
+    "ms": "LLM tempatan tidak tersedia; teruskan perancangan berstruktur"
+  },
+  "Local model plan received; numerical and eligibility gates remain deterministic": {
+    "zh": "已收到本地模型计划；数值计算和资格约束仍由确定性规则控制",
+    "ms": "Pelan model tempatan diterima; pengiraan dan syarat kelayakan kekal deterministik"
+  },
+  "Desktop screening only; no construction approval or investment recommendation.": {
+    "zh": "仅供桌面筛选；不构成建设批准或投资建议。",
+    "ms": "Saringan meja sahaja; bukan kelulusan pembinaan atau cadangan pelaburan."
+  },
+  "No stable-water raster, local restriction layer, bathymetry or grid-headroom verification is built in.": {
+    "zh": "未内置稳定水域栅格、地方限制图层、水深或电网剩余容量核验。",
+    "ms": "Tiada raster air stabil, lapisan sekatan tempatan, batimetri atau pengesahan baki kapasiti grid terbina dalam."
+  },
+  "Unverified eligible area uses a separately labeled scenario fraction, never a measured value.": {
+    "zh": "未核验的可用面积使用单独标注的情景比例，不作为实测值。",
+    "ms": "Luas layak belum disahkan menggunakan pecahan senario berlabel, bukan nilai yang diukur."
+  },
+  "No calibrated FPV cooling gain; no automatic hydro dispatch or engineering certification.": {
+    "zh": "无经校准的漂浮式光伏冷却增益；无自动水电调度或工程认证。",
+    "ms": "Tiada keuntungan penyejukan FPV ditentukur; tiada penjadualan hidro automatik atau pensijilan kejuruteraan."
+  },
+  "SYNTHETIC DEMO: every water body and weather series is invented for testing; no real-site recommendation.": {
+    "zh": "模拟演示：所有水体与气象序列均为虚构测试数据，不提出真实场址建议。",
+    "ms": "DEMO SINTETIK: semua badan air dan siri cuaca direka untuk ujian; tiada cadangan tapak sebenar."
+  },
+  "Waterbody crosses study window; full area displayed, not included in regional totals": {
+    "zh": "水体跨越研究边界；显示完整面积，但不计入区域总量",
+    "ms": "Badan air merentasi sempadan kajian; luas penuh dipaparkan tetapi tidak termasuk dalam jumlah wilayah"
+  },
+  "Potential duplicate overlapping waterbody; identity must be resolved": {
+    "zh": "水体可能重叠重复，须核实身份",
+    "ms": "Badan air mungkin bertindih dan berulang; identiti perlu disahkan"
+  },
+  "Chinese local regulatory applicability not documented": {
+    "zh": "尚未记录中国当地法规适用性",
+    "ms": "Pemakaian peraturan tempatan China belum didokumenkan"
+  },
+  "Insufficient declared eligible area under the selected layout scenario": {
+    "zh": "当前布局情景下声明的可用面积不足",
+    "ms": "Luas layak diisytiharkan tidak mencukupi di bawah senario susun atur dipilih"
+  },
+  "Target exceeds this assumed-area scenario; actual capacity not established": {
+    "zh": "目标超出假设面积情景；实际容量尚未确定",
+    "ms": "Sasaran melebihi senario keluasan andaian ini; kapasiti sebenar belum ditentukan"
+  },
+  "Transparent single-objective investigation priority: scenario capacity in Mode A; modeled specific yield in Mode B. Not six-dimension GIS-MCDA.": {
+    "zh": "透明的单目标调查排序：模式 A 按情景容量，模式 B 按模拟单位容量发电量。未实施六维 GIS-MCDA。",
+    "ms": "Keutamaan penyiasatan satu objektif yang telus: kapasiti senario dalam Mod A; hasil tenaga khusus model dalam Mod B. Bukan GIS-MCDA enam dimensi."
+  },
+  "Up to selected budget, prioritizing declared desktop-eligible sites, then scenario capacity; no global optimality claim.": {
+    "zh": "在所选数量上限内，先考虑声明满足桌面筛选条件的场址，再按情景容量排序；不声称全局最优。",
+    "ms": "Sehingga had dipilih, utamakan tapak yang diisytiharkan layak dalam saringan meja, kemudian kapasiti senario; tiada dakwaan optimum global."
+  },
+  "Sensitivity totals cover only non-excluded, fully contained, nonduplicate candidates; not legal regional potential.": {
+    "zh": "敏感性总量仅涵盖未排除、完全位于范围内且不重复的候选点，并非合法可开发的区域潜力。",
+    "ms": "Jumlah sensitiviti hanya merangkumi calon tidak dikecualikan, sepenuhnya dalam kawasan dan tidak berulang; bukan potensi wilayah yang diluluskan undang-undang."
+  },
+  "Review and accept the labeled scenario assumptions before running": {
+    "zh": "运行前请检查并确认标明的情景假设",
+    "ms": "Semak dan terima andaian senario berlabel sebelum menjalankan"
+  },
+  "Another run is active; wait or cancel it": {
+    "zh": "另一个任务正在运行，请等待或取消",
+    "ms": "Proses lain sedang aktif; tunggu atau batalkannya"
+  },
+  "Choose an ordered study window no larger than 1 degree on each side": {
+    "zh": "请按正确顺序填写研究边界，每边不超过 1 度",
+    "ms": "Pilih sempadan kajian yang tersusun dengan setiap sisi tidak melebihi 1 darjah"
+  },
+  "Import a GeoJSON FeatureCollection": {
+    "zh": "请导入 GeoJSON FeatureCollection",
+    "ms": "Import FeatureCollection GeoJSON"
+  },
+  "Import is limited to 300 features": {
+    "zh": "最多导入 300 个要素",
+    "ms": "Import dihadkan kepada 300 ciri"
+  },
+  "pond": {
+    "zh": "池塘",
+    "ms": "kolam"
+  },
+  "reservoir": {
+    "zh": "水库",
+    "ms": "takungan"
+  },
+  "lake": {
+    "zh": "湖泊",
+    "ms": "tasik"
+  },
+  "unknown": {
+    "zh": "未知",
+    "ms": "tidak diketahui"
+  },
+  "Jan": {
+    "zh": "1月",
+    "ms": "Jan"
+  },
+  "Feb": {
+    "zh": "2月",
+    "ms": "Feb"
+  },
+  "Mar": {
+    "zh": "3月",
+    "ms": "Mac"
+  },
+  "Apr": {
+    "zh": "4月",
+    "ms": "Apr"
+  },
+  "May": {
+    "zh": "5月",
+    "ms": "Mei"
+  },
+  "Jun": {
+    "zh": "6月",
+    "ms": "Jun"
+  },
+  "Jul": {
+    "zh": "7月",
+    "ms": "Jul"
+  },
+  "Aug": {
+    "zh": "8月",
+    "ms": "Ogos"
+  },
+  "Sep": {
+    "zh": "9月",
+    "ms": "Sep"
+  },
+  "Oct": {
+    "zh": "10月",
+    "ms": "Okt"
+  },
+  "Nov": {
+    "zh": "11月",
+    "ms": "Nov"
+  },
+  "Dec": {
+    "zh": "12月",
+    "ms": "Dis"
+  },
+  "Language": {
+    "zh": "语言",
+    "ms": "Bahasa"
+  },
+  "Interface language changes instantly. Source titles, original technical messages and downloadable audit files retain their original language.": {
+    "zh": "界面语言即时切换。来源标题、原始技术信息和下载的审计文件保留原文。",
+    "ms": "Bahasa antara muka bertukar serta-merta. Tajuk sumber, mesej teknikal asal dan fail audit yang dimuat turun dikekalkan dalam bahasa asal."
+  },
+  "Report · MD (English original)": {
+    "zh": "报告 · MD（英文原稿）",
+    "ms": "Laporan · MD (asal bahasa Inggeris)"
+  },
+  "Version 0.2 · Three languages": {
+    "zh": "版本 0.2 · 三语界面",
+    "ms": "Versi 0.2 · Tiga bahasa"
+  },
+  "Declared prohibited constraint; cannot be offset by capacity or energy": {
+    "zh": "已声明禁止性约束，不能用容量或发电量抵消",
+    "ms": "Sekatan larangan diisytiharkan; tidak boleh diimbangi oleh kapasiti atau tenaga"
+  },
+  "Critical permission, environmental, engineering, grid or eligible-area evidence missing": {
+    "zh": "缺少关键许可、环境、工程、电网或可用面积证据",
+    "ms": "Bukti kritikal tentang kebenaran, alam sekitar, kejuruteraan, grid atau luas layak tiada"
+  },
+  "Local Ollama unavailable; used structured tool planner. No remote or paid model called.": {
+    "zh": "本地 Ollama 不可用，已使用结构化工具规划器。未调用远程或付费模型。",
+    "ms": "Ollama tempatan tidak tersedia; perancang alat berstruktur digunakan. Tiada model jauh atau berbayar dipanggil."
+  },
+  "No independently verified retraction clearance for discovered literature; metadata only.": {
+    "zh": "检索文献仅含元数据，尚未独立核查撤稿状态。",
+    "ms": "Literatur ditemui hanya mengandungi metadata; status penarikan balik belum disahkan secara bebas."
+  },
+  "Per-feature declared license; not independently verified": {
+    "zh": "各要素声明的许可，未经独立核验",
+    "ms": "Lesen diisytiharkan bagi setiap ciri; belum disahkan secara bebas"
+  },
+  "User GeoJSON": {
+    "zh": "用户 GeoJSON",
+    "ms": "GeoJSON pengguna"
+  },
+  "Software method reference": {
+    "zh": "软件方法参考",
+    "ms": "Rujukan kaedah perisian"
+  },
+  "Provider documentation": {
+    "zh": "数据提供方文档",
+    "ms": "Dokumentasi pembekal"
+  },
+  "Phase 0 selected sections reviewed": {
+    "zh": "阶段 0 已审阅所选章节",
+    "ms": "Bahagian terpilih disemak pada Fasa 0"
+  },
+  "Phase 0 thermal-model sections reviewed": {
+    "zh": "阶段 0 已审阅热模型章节",
+    "ms": "Bahagian model terma disemak pada Fasa 0"
+  },
+  "REQUEST TO EVIDENCE": {
+    "zh": "从需求到证据",
+    "ms": "DARIPADA PERMINTAAN KEPADA BUKTI"
+  },
+  "Find water bodies from your request": {
+    "zh": "用一句话开始水域选址",
+    "ms": "Cari badan air berdasarkan permintaan anda"
+  },
+  "MAP WORKFLOW · 0.3": {
+    "zh": "地图工作流 · 0.3",
+    "ms": "ALIRAN KERJA PETA · 0.3"
+  },
+  "Describe your task": {
+    "zh": "描述需求",
+    "ms": "Terangkan tugas"
+  },
+  "Confirm the location": {
+    "zh": "确认地区",
+    "ms": "Sahkan lokasi"
+  },
+  "Select or draw water boundaries": {
+    "zh": "选择或勾画水体边界",
+    "ms": "Pilih atau lukis sempadan air"
+  },
+  "Run and review conclusions": {
+    "zh": "计算并查看结论",
+    "ms": "Jalankan dan semak kesimpulan"
+  },
+  "Describe the region and target capacity": {
+    "zh": "描述地区与目标容量",
+    "ms": "Nyatakan kawasan dan kapasiti sasaran"
+  },
+  "Find water bodies in Selangor for a 10 MWp floating solar project.": {
+    "zh": "帮我在雪兰莪寻找适合 10 MWp 漂浮式光伏项目的水域。",
+    "ms": "Cari badan air di Selangor untuk projek solar terapung 10 MWp."
+  },
+  "Location name override · optional": {
+    "zh": "地区名称补充 · 可选",
+    "ms": "Nama lokasi gantian · pilihan"
+  },
+  "Search country": {
+    "zh": "搜索国家",
+    "ms": "Negara carian"
+  },
+  "Interpret request and locate": {
+    "zh": "解析需求并定位",
+    "ms": "Tafsir permintaan dan cari lokasi"
+  },
+  "Search Google Maps": {
+    "zh": "在 Google 地图中搜索",
+    "ms": "Cari dalam Google Maps"
+  },
+  "Public map workflow: Nominatim locates places, OSM supplies mapped water boundaries. Google opens separately for reference; no Google data is automatically fetched.": {
+    "zh": "公开地图流程：Nominatim 定位地区，OSM 提供水体边界。Google 地图另行打开供参考，不会自动提取 Google 数据。",
+    "ms": "Aliran peta awam: Nominatim mencari lokasi, OSM menyediakan sempadan air. Google dibuka berasingan untuk rujukan; tiada data Google diambil secara automatik."
+  },
+  "Confirm the location, then zoom or pan to a small search window. The map window is not the whole administrative region. Only region and explicit numeric capacity are parsed; review all other requested conditions yourself.": {
+    "zh": "确认地点后，缩放或拖动地图确定小范围。当前地图窗口不代表完整行政区域。系统仅解析地区与明确数字容量，其他要求须另行核验。",
+    "ms": "Sahkan lokasi, kemudian zum atau gerakkan peta kepada kawasan kecil. Paparan peta bukan seluruh wilayah pentadbiran. Hanya lokasi dan kapasiti angka jelas ditafsir; semak syarat lain secara manual."
+  },
+  "Search water bodies in this map": {
+    "zh": "检索当前地图内的水体",
+    "ms": "Cari badan air dalam peta ini"
+  },
+  "Draw a missing water boundary": {
+    "zh": "补画缺失水体边界",
+    "ms": "Lukis sempadan air yang tiada"
+  },
+  "Undo vertex": {
+    "zh": "撤销一个顶点",
+    "ms": "Buat asal bucu"
+  },
+  "Cancel drawing": {
+    "zh": "取消勾画",
+    "ms": "Batalkan lukisan"
+  },
+  "Finish and measure": {
+    "zh": "完成并测算",
+    "ms": "Selesaikan dan ukur"
+  },
+  "Click a water polygon or its checkbox to select it. Basemap is OpenStreetMap, not satellite imagery. Missing tiles do not prove that a lake is absent.": {
+    "zh": "点击水体或复选框选择。底图为 OpenStreetMap，不是卫星影像；地图未加载不能证明湖泊不存在。",
+    "ms": "Klik poligon air atau kotak pilihan untuk memilihnya. Peta asas ialah OpenStreetMap, bukan imej satelit. Jubin yang tiada tidak membuktikan tasik tidak wujud."
+  },
+  "Interactive water boundary map": {
+    "zh": "交互式水体边界地图",
+    "ms": "Peta sempadan air interaktif"
+  },
+  "Report a map issue": {
+    "zh": "报告地图问题",
+    "ms": "Laporkan masalah peta"
+  },
+  "Name for the drawn water body": {
+    "zh": "勾画水体名称",
+    "ms": "Nama badan air yang dilukis"
+  },
+  "Water body name": {
+    "zh": "水体名称",
+    "ms": "Nama badan air"
+  },
+  "Boundary evidence or observation note": {
+    "zh": "边界依据或观察说明",
+    "ms": "Bukti sempadan atau nota pemerhatian"
+  },
+  "Describe how you identified the shoreline; note uncertainty.": {
+    "zh": "说明如何识别岸线，并注明不确定性。",
+    "ms": "Terangkan cara mengenal pasti garis pantai; catat ketidakpastian."
+  },
+  "Area uses the full polygon, not the search rectangle; islands mapped in OpenStreetMap are removed. Drawn outlines are unverified estimates without islands; use GeoJSON import for those. Preview capacity uses the current scenario assumptions; it is not legal or engineering suitability.": {
+    "zh": "面积根据完整多边形计算，不使用搜索矩形；OpenStreetMap 中标出的岛屿已扣除。勾画边界为未核验估算，不能包含岛屿；需要时请用 GeoJSON 导入。容量预览基于当前情景假设，不代表法规或工程适宜性。",
+    "ms": "Luas dikira daripada poligon penuh, bukan segi empat carian; pulau yang dipetakan dalam OpenStreetMap ditolak. Garisan dilukis ialah anggaran belum disahkan tanpa pulau; gunakan import GeoJSON untuk itu. Pratonton kapasiti menggunakan andaian senario semasa; ia bukan kesesuaian undang-undang atau kejuruteraan."
+  },
+  "I have checked the selected water boundaries. This confirms geometry only, not permits, ecology, engineering or grid suitability.": {
+    "zh": "我已检查所选水体边界。这仅确认几何边界，不代表许可、生态、工程或电网条件合格。",
+    "ms": "Saya telah menyemak sempadan air dipilih. Ini hanya mengesahkan geometri, bukan permit, ekologi, kejuruteraan atau kesesuaian grid."
+  },
+  "Use selected boundaries for assessment": {
+    "zh": "用所选边界进行评估",
+    "ms": "Gunakan sempadan dipilih untuk penilaian"
+  },
+  "After applying, review the assumptions below and select Run assessment. Energy is calculated from complete hourly weather, never from area alone.": {
+    "zh": "应用后，请检查下方假设并点击运行评估。发电量依据完整逐小时气象计算，不仅凭面积推算。",
+    "ms": "Selepas digunakan, semak andaian di bawah dan pilih Jalankan penilaian. Tenaga dikira daripada cuaca setiap jam yang lengkap, bukan luas sahaja."
+  },
+  "Working on your map request...": {
+    "zh": "正在处理地图请求……",
+    "ms": "Sedang memproses permintaan peta..."
+  },
+  "Location confirmed. Adjust the map, then search water bodies. Large regions are searched one small window at a time.": {
+    "zh": "已确认地点。请调整地图后搜索水体；大地区按小范围分次调查。",
+    "ms": "Lokasi disahkan. Laraskan peta, kemudian cari badan air. Wilayah besar dikaji satu kawasan kecil pada satu masa."
+  },
+  "Application is still loading. Try again shortly.": {
+    "zh": "程序仍在加载，请稍后重试。",
+    "ms": "Aplikasi masih dimuatkan. Cuba sebentar lagi."
+  },
+  "Location could not be extracted. Enter a location name in the override field and try again.": {
+    "zh": "未能识别地区，请在地区名称补充框中填写后重试。",
+    "ms": "Lokasi tidak dapat dikenal pasti. Masukkan nama lokasi gantian dan cuba lagi."
+  },
+  "No location match returned. Refine the location name or use the existing coordinate and GeoJSON inputs below.": {
+    "zh": "未找到匹配地点，请细化名称，或使用下方经纬度与 GeoJSON 输入。",
+    "ms": "Tiada lokasi sepadan. Perincikan nama atau gunakan input koordinat dan GeoJSON di bawah."
+  },
+  "Choose the matching location below. A place bounding box is not a lake boundary.": {
+    "zh": "请从下方选择正确地点。地点显示范围不是湖泊边界。",
+    "ms": "Pilih lokasi yang sepadan di bawah. Kotak lokasi bukan sempadan tasik."
+  },
+  "Target fits the assumed-area scenario; suitability unverified.": {
+    "zh": "当前假设面积情景可容纳目标容量；适宜性未核验。",
+    "ms": "Sasaran muat dalam senario luas andaian; kesesuaian belum disahkan."
+  },
+  "Target exceeds the current area scenario": {
+    "zh": "目标容量超出当前面积情景",
+    "ms": "Sasaran melebihi senario keluasan semasa"
+  },
+  "Open this water body in Google Maps": {
+    "zh": "在 Google 地图查看此水体",
+    "ms": "Buka badan air ini dalam Google Maps"
+  },
+  "No complete water boundaries found. Zoom or move the map, draw a boundary, or import GeoJSON. No area has been invented.": {
+    "zh": "未找到完整水体边界。请缩放或移动地图、补画边界，或导入 GeoJSON。系统没有虚构面积。",
+    "ms": "Tiada sempadan air lengkap ditemui. Zum atau gerakkan peta, lukis sempadan atau import GeoJSON. Tiada keluasan direka."
+  },
+  "Confirm a location first": {
+    "zh": "请先确认地点",
+    "ms": "Sahkan lokasi dahulu"
+  },
+  "Search finished. Select water bodies and review their full boundaries. Open, invalid and cross-window boundaries are omitted.": {
+    "zh": "检索完成。请选择水体并检查完整边界；不闭合、无效或跨窗口的边界已略过。",
+    "ms": "Carian selesai. Pilih badan air dan semak sempadan penuh. Sempadan terbuka, tidak sah dan merentasi kawasan diabaikan."
+  },
+  "Click each shoreline vertex in order. Use Undo to correct a point, then Finish and measure. Do not include land or islands.": {
+    "zh": "沿岸线依次点击顶点，可撤销修正，再点击完成并测算。请勿将陆地或岛屿纳入水面。",
+    "ms": "Klik bucu garis pantai mengikut urutan. Gunakan Buat asal untuk membetulkan titik, kemudian Selesaikan dan ukur. Jangan masukkan daratan atau pulau."
+  },
+  "Draw at least three boundary vertices": {
+    "zh": "请至少勾画三个边界顶点",
+    "ms": "Lukis sekurang-kurangnya tiga bucu sempadan"
+  },
+  "Provide a water-body name and a boundary evidence note": {
+    "zh": "请填写水体名称与边界依据说明",
+    "ms": "Berikan nama badan air dan nota bukti sempadan"
+  },
+  "Drawn area calculated. Verify the outline before selecting it for assessment.": {
+    "zh": "已计算勾画面积，请核实边界后用于评估。",
+    "ms": "Luas lukisan dikira. Sahkan garisan sebelum menggunakannya untuk penilaian."
+  },
+  "Select at least one water body": {
+    "zh": "请至少选择一个水体",
+    "ms": "Pilih sekurang-kurangnya satu badan air"
+  },
+  "Confirm map boundaries before running": {
+    "zh": "运行前请确认地图边界",
+    "ms": "Sahkan sempadan peta sebelum menjalankan"
+  },
+  "Selected boundaries span more than 1 degree; use a smaller group": {
+    "zh": "所选边界跨度超过 1 度，请缩小选择范围",
+    "ms": "Rentang sempadan dipilih melebihi 1 darjah; pilih kumpulan lebih kecil"
+  },
+  "Boundaries applied. Review assumptions below, acknowledge them, then run the assessment.": {
+    "zh": "边界已应用。请检查下方假设，勾选确认后运行评估。",
+    "ms": "Sempadan digunakan. Semak andaian di bawah, akui andaian, kemudian jalankan penilaian."
+  },
+  "Preliminary conclusions": {
+    "zh": "初步结论",
+    "ms": "Kesimpulan awal"
+  },
+  "Capacity fit describes the selected area assumptions only. It is not approval or verified project feasibility.": {
+    "zh": "容量匹配仅描述所选面积假设，不代表批准或经核验的项目可行性。",
+    "ms": "Padanan kapasiti hanya berdasarkan andaian luas dipilih. Ini bukan kelulusan atau kebolehlaksanaan projek yang disahkan."
+  },
+  "Excluded by declared constraints": {
+    "zh": "因已声明的约束而排除",
+    "ms": "Dikecualikan oleh kekangan yang dinyatakan"
+  },
+  "Boundary or identity review required": {
+    "zh": "须核验边界或水体身份",
+    "ms": "Semakan sempadan atau identiti diperlukan"
+  },
+  "Energy assessment incomplete": {
+    "zh": "发电评估尚未完成",
+    "ms": "Penilaian tenaga belum lengkap"
+  },
+  "Further investigation only; suitability is unverified": {
+    "zh": "仅建议进一步调查；适宜性未核验",
+    "ms": "Untuk penyiasatan lanjut sahaja; kesesuaian belum disahkan"
+  },
+  "Verify seasonal water extent, permits, ecology, engineering and grid capacity.": {
+    "zh": "请核查季节性水域范围、许可、生态、工程及电网容量。",
+    "ms": "Sahkan keluasan air bermusim, permit, ekologi, kejuruteraan dan kapasiti grid."
+  },
+  "Enter a research request first": {
+    "zh": "请先输入研究需求",
+    "ms": "Masukkan permintaan penyelidikan dahulu"
+  },
+  "Multiple capacities found. Specify one target capacity in the request": {
+    "zh": "识别到多个容量，请在需求中指定一个目标容量",
+    "ms": "Beberapa kapasiti ditemui. Nyatakan satu kapasiti sasaran"
+  },
+  "Zoom in: search window must be no larger than 1 degree on each side": {
+    "zh": "请放大地图：检索范围每边不得超过 1 度",
+    "ms": "Zum masuk: setiap sisi kawasan carian tidak boleh melebihi 1 darjah"
+  },
+  "Window is outside Malaysia screening envelope": {
+    "zh": "范围超出马来西亚筛选区域",
+    "ms": "Kawasan di luar lingkungan saringan Malaysia"
+  },
+  "Window is outside China screening envelope": {
+    "zh": "范围超出中国筛选区域",
+    "ms": "Kawasan di luar lingkungan saringan China"
+  },
+  "Map request already running; wait for it to finish": {
+    "zh": "地图请求正在进行，请等待完成",
+    "ms": "Permintaan peta sedang berjalan; tunggu sehingga selesai"
+  },
+  "Basemap tiles could not load. Do not trace unseen shorelines; retry or import a licensed boundary.": {
+    "zh": "底图加载失败。请勿勾画看不见的岸线；可重试或导入已授权边界。",
+    "ms": "Jubin peta asas gagal dimuatkan. Jangan lukis garis pantai yang tidak kelihatan; cuba lagi atau import sempadan berlesen."
+  },
+  "More than 300 water polygons returned; narrow the study window": {
+    "zh": "返回水体超过 300 个，请放大地图、缩小搜索范围后重试",
+    "ms": "Lebih daripada 300 poligon air ditemui; zum masuk dan kecilkan kawasan carian"
+  },
+  "Version 0.3 · Map workflow": {
+    "zh": "版本 0.3 · 地图工作流",
+    "ms": "Versi 0.3 · Aliran kerja peta"
+  },
+  "Scenario capacity limit": {
+    "zh": "面积情景容量上限",
+    "ms": "Had kapasiti senario"
+  },
+  "Modeled project capacity": {
+    "zh": "发电模拟所用容量",
+    "ms": "Kapasiti projek yang dimodelkan"
+  },
+  "Chat with AquaSolar": {
+    "zh": "与 AquaSolar 对话",
+    "ms": "Berbual dengan AquaSolar"
+  },
+  "Version 0.4 · Local conversation": {
+    "zh": "版本 0.4 · 本地对话",
+    "ms": "Versi 0.4 · Perbualan setempat"
+  },
+  "AQUASOLAR · LOCAL AGENT": {
+    "zh": "AQUASOLAR · 本地智能体",
+    "ms": "AQUASOLAR · EJEN SETEMPAT"
+  },
+  "What would you like to investigate?": {
+    "zh": "你想研究什么？",
+    "ms": "Apakah yang ingin anda kaji?"
+  },
+  "Ask naturally. Follow the tools. Review the evidence.": {
+    "zh": "直接提问，查看工具进度，追溯结果证据。",
+    "ms": "Tanya secara semula jadi. Ikuti alat. Semak bukti."
+  },
+  "New conversation": {
+    "zh": "新对话",
+    "ms": "Perbualan baharu"
+  },
+  "Checking local model…": {
+    "zh": "正在检查本地模型……",
+    "ms": "Menyemak model setempat…"
+  },
+  "Check model": {
+    "zh": "检查模型连接",
+    "ms": "Semak model"
+  },
+  "Local model ready · Qwen3 4B": {
+    "zh": "本地模型已就绪 · Qwen3 4B",
+    "ms": "Model setempat sedia · Qwen3 4B"
+  },
+  "Local model not ready. Start AquaSolar Desktop.": {
+    "zh": "本地模型未就绪，请启动 AquaSolar 桌面程序。",
+    "ms": "Model belum sedia. Mulakan AquaSolar Desktop."
+  },
+  "Runs locally with Qwen3. Map and weather tools access public services. Results are preliminary research.": {
+    "zh": "使用 Qwen3 在本机对话。地图和气象工具会访问公开服务，结果仅供初步研究。",
+    "ms": "Berbual secara setempat dengan Qwen3. Alat peta dan cuaca mengakses perkhidmatan awam. Hasil ialah kajian awal."
+  },
+  "Tool activity": {
+    "zh": "工具执行进度",
+    "ms": "Aktiviti alat"
+  },
+  "Your message": {
+    "zh": "你的问题",
+    "ms": "Mesej anda"
+  },
+  "Send message": {
+    "zh": "发送",
+    "ms": "Hantar mesej"
+  },
+  "Stop": {
+    "zh": "停止",
+    "ms": "Henti"
+  },
+  "Open assessment": {
+    "zh": "打开评估报告",
+    "ms": "Buka penilaian"
+  },
+  "Find water bodies near Putrajaya for 1 MWp and estimate annual energy.": {
+    "zh": "寻找布城附近可容纳 1 MWp 的水体，并估算年发电量。",
+    "ms": "Cari badan air berhampiran Putrajaya untuk 1 MWp dan anggar tenaga tahunan."
+  },
+  "Recent": {
+    "zh": "最近",
+    "ms": "Terkini"
+  },
+  "Remove conversation": {
+    "zh": "移除对话",
+    "ms": "Buang perbualan"
+  },
+  "Ask about lakes, reservoirs or a hydropower dam.": {
+    "zh": "可以询问湖泊、水库或水电站。",
+    "ms": "Tanya tentang tasik, takungan atau empangan hidroelektrik."
+  },
+  "AquaSolar can make mistakes. Results are preliminary research.": {
+    "zh": "AquaSolar 可能出错，结果仅供初步研究。",
+    "ms": "AquaSolar boleh membuat kesilapan. Hasil ialah penyelidikan awal."
+  },
+  "Ask AquaSolar…  (Enter to send, Shift+Enter for a new line)": {
+    "zh": "向 AquaSolar 提问…（Enter 发送，Shift+Enter 换行）",
+    "ms": "Tanya AquaSolar…  (Enter untuk hantar, Shift+Enter untuk baris baharu)"
+  },
+  "Conversations": {
+    "zh": "对话",
+    "ms": "Perbualan"
+  },
+  "Sources & methods": {
+    "zh": "数据来源与方法",
+    "ms": "Sumber & kaedah"
+  },
+  "Research prototype": {
+    "zh": "研究原型",
+    "ms": "Prototaip penyelidikan"
+  },
+  "How this workspace runs": {
+    "zh": "本工作台如何运行",
+    "ms": "Cara ruang kerja ini berjalan"
+  },
+  "No language model": {
+    "zh": "不使用语言模型",
+    "ms": "Tiada model bahasa"
+  },
+  "The research workspace runs a fixed sequence of scientific tools that you control step by step; no language model is used here. The AI agent that plans and chooses tools is in Chat.": {
+    "zh": "研究工作台按固定顺序运行科学工具，由你逐步控制，这里不使用语言模型。负责规划和选择工具的 AI agent 在聊天页。",
+    "ms": "Ruang kerja penyelidikan menjalankan urutan alat saintifik yang tetap dan anda kawal langkah demi langkah; tiada model bahasa digunakan di sini. Ejen AI yang merancang dan memilih alat berada dalam Chat."
+  },
+  "Request URL": {
+    "zh": "请求链接",
+    "ms": "URL permintaan"
+  },
+  "Research workspace: fixed scientific tool sequence (no language model)": {
+    "zh": "研究工作台：固定的科学工具流程（不使用语言模型）",
+    "ms": "Ruang kerja penyelidikan: urutan alat saintifik tetap (tiada model bahasa)"
+  },
+  "AI agent (chat): the language model chose this tool; every number comes from deterministic scientific code": {
+    "zh": "AI agent（聊天）：由语言模型选择调用此工具；所有数字均来自确定性的科学计算代码",
+    "ms": "Ejen AI (chat): model bahasa memilih alat ini; setiap nombor datang daripada kod saintifik deterministik"
+  },
+  "Version 0.5.0 · Cloud or local model": {
+    "zh": "版本 0.5.0 · 云端或本地模型",
+    "ms": "Versi 0.5.0 · Model awan atau tempatan"
+  },
+  "Search finished: no complete water boundaries in this map window.": {
+    "zh": "搜索完成：当前地图窗口内没有完整的水体边界。",
+    "ms": "Carian selesai: tiada sempadan air lengkap dalam tetingkap peta ini."
+  },
+  "Total investment (CAPEX)": {
+    "zh": "总投资（CAPEX）",
+    "ms": "Jumlah pelaburan (CAPEX)"
+  },
+  "Annual O&M (OPEX)": {
+    "zh": "年运维费用（OPEX）",
+    "ms": "Kos O&M tahunan (OPEX)"
+  },
+  "Year-1 revenue": {
+    "zh": "第一年收入",
+    "ms": "Hasil tahun pertama"
+  },
+  "NPV (net present value)": {
+    "zh": "净现值（NPV）",
+    "ms": "Nilai kini bersih (NPV)"
+  },
+  "LCOE (cost per kWh)": {
+    "zh": "平准化度电成本（LCOE）",
+    "ms": "LCOE (kos per kWh)"
+  },
+  "Electricity price (your input)": {
+    "zh": "电价（你输入的）",
+    "ms": "Harga elektrik (input anda)"
+  },
+  "Simple payback": {
+    "zh": "简单回收期",
+    "ms": "Tempoh bayar balik mudah"
+  },
+  "Discounted payback": {
+    "zh": "折现回收期",
+    "ms": "Tempoh bayar balik terdiskaun"
+  },
+  "years": {
+    "zh": "年",
+    "ms": "tahun"
+  },
+  "Not recovered within lifetime": {
+    "zh": "寿命期内无法收回",
+    "ms": "Tidak pulih dalam jangka hayat"
+  },
+  "At these inputs the scenario recovers its costs: NPV is positive and LCOE is below the electricity price.": {
+    "zh": "按这组输入，这个情景能收回成本：净现值为正，度电成本低于电价。",
+    "ms": "Dengan input ini, senario memulihkan kosnya: NPV positif dan LCOE di bawah harga elektrik."
+  },
+  "At these inputs the scenario does not recover its costs: NPV is negative and LCOE is above the electricity price.": {
+    "zh": "按这组输入，这个情景收不回成本：净现值为负，度电成本高于电价。",
+    "ms": "Dengan input ini, senario tidak memulihkan kosnya: NPV negatif dan LCOE melebihi harga elektrik."
+  },
+  "Unlevered pre-tax scenario; full export assumed; excludes financing, replacement, taxes and salvage.": {
+    "zh": "无杠杆、税前情景；假设全部电量都能送出；不含融资、设备更换、税费和残值。",
+    "ms": "Senario tanpa leveraj sebelum cukai; eksport penuh diandaikan; tidak termasuk pembiayaan, penggantian, cukai dan nilai sisa."
+  },
+  "Extends beyond the search box; full boundary kept.": {
+    "zh": "超出搜索框，已保留完整边界。",
+    "ms": "Melebihi kotak carian; sempadan penuh dikekalkan."
+  },
+  "OSM multipolygon relation": {
+    "zh": "OSM 多部分边界（relation）",
+    "ms": "Hubungan multipoligon OSM"
+  },
+  "Find water bodies in Putrajaya for a 1 MWp floating solar project and estimate the annual energy.": {
+    "zh": "在布城找适合 1 MWp 漂浮光伏项目的水体，并估算年发电量。",
+    "ms": "Cari badan air di Putrajaya untuk projek solar terapung 1 MWp dan anggarkan tenaga tahunan."
+  },
+  "Assess a hydropower plant at latitude 15.1997, longitude 105.4437 with 36 MW hydro capacity. Add 45 MW of floating PV.": {
+    "zh": "评估一座水电站：纬度 15.1997，经度 105.4437，水电装机 36 MW，加装 45 MW 漂浮光伏。",
+    "ms": "Nilai loji hidro di latitud 15.1997, longitud 105.4437 dengan kapasiti hidro 36 MW. Tambah 45 MW PV terapung."
+  },
+  "Show my previous assessments.": {
+    "zh": "显示我之前的评估。",
+    "ms": "Tunjukkan penilaian saya sebelum ini."
+  },
+  "Model ready": {
+    "zh": "模型已就绪",
+    "ms": "Model sedia"
+  },
+  "Chat": {
+    "zh": "聊天",
+    "ms": "Sembang"
+  },
+  "Workspace · map selection": {
+    "zh": "工作台 · 地图选择",
+    "ms": "Ruang kerja · pilihan peta"
+  },
+  "Workspace · area search": {
+    "zh": "工作台 · 区域搜索",
+    "ms": "Ruang kerja · carian kawasan"
+  },
+  "GeoJSON file": {
+    "zh": "GeoJSON 文件",
+    "ms": "Fail GeoJSON"
+  },
+  "Synthetic demo": {
+    "zh": "合成演示",
+    "ms": "Demo sintetik"
+  },
+  "Project size": {
+    "zh": "项目规模",
+    "ms": "Saiz projek"
+  },
+  "Regional screening": {
+    "zh": "区域普查",
+    "ms": "Saringan wilayah"
+  },
+  "water bodies": {
+    "zh": "个水体",
+    "ms": "badan air"
+  },
+  "No energy calculated": {
+    "zh": "未计算发电量",
+    "ms": "Tiada tenaga dikira"
+  },
+  "with economics": {
+    "zh": "含经济分析",
+    "ms": "dengan ekonomi"
+  },
+  "No assessment matches this filter.": {
+    "zh": "没有符合筛选条件的评估。",
+    "ms": "Tiada penilaian sepadan dengan penapis ini."
+  },
+  "Filter by place or water body": {
+    "zh": "按地点或水体名称筛选",
+    "ms": "Tapis mengikut tempat atau badan air"
+  },
+  "Filter saved assessments": {
+    "zh": "筛选已保存的评估",
+    "ms": "Tapis penilaian tersimpan"
+  },
+  "Inside a mapped protected or heritage area": {
+    "zh": "位于地图标注的保护区或遗产地内",
+    "ms": "Di dalam kawasan perlindungan atau warisan yang dipetakan"
+  },
+  "Protected-area check unavailable this time.": {
+    "zh": "本次无法完成保护区检查。",
+    "ms": "Semakan kawasan perlindungan tidak tersedia kali ini."
+  },
+  "Name and type not recorded in OpenStreetMap: confirm on a satellite map that this is open water.": {
+    "zh": "OpenStreetMap 中没有记录名称和类型：请在卫星图上确认这是开阔水面。",
+    "ms": "Nama dan jenis tidak direkodkan dalam OpenStreetMap: sahkan pada peta satelit bahawa ini air terbuka."
+  },
+  "Ice and snow risk": {
+    "zh": "结冰和积雪风险",
+    "ms": "Risiko ais dan salji"
+  },
+  "Months with mean air temperature below 0 °C": {
+    "zh": "月平均气温低于 0 °C 的月份",
+    "ms": "Bulan dengan suhu udara purata di bawah 0 °C"
+  },
+  "The model does not reduce energy for ice or snow in these months; floating structures and anchoring also need an ice assessment.": {
+    "zh": "模型没有因结冰或积雪而减少这些月份的发电量；浮体结构和锚固也需要单独评估冰荷载。",
+    "ms": "Model tidak mengurangkan tenaga untuk ais atau salji pada bulan ini; struktur terapung dan penambatan juga perlu penilaian ais."
+  },
+  "Excluded: inside a mapped protected or heritage area": {
+    "zh": "已排除：位于地图标注的保护区或遗产地内",
+    "ms": "Dikecualikan: di dalam kawasan perlindungan atau warisan yang dipetakan"
+  },
+  "API key": {
+    "zh": "API key",
+    "ms": "Kunci API"
+  },
+  "Save key": {
+    "zh": "保存 key",
+    "ms": "Simpan kunci"
+  },
+  "Remove key": {
+    "zh": "删除 key",
+    "ms": "Buang kunci"
+  },
+  "Key saved": {
+    "zh": "已保存 key",
+    "ms": "Kunci disimpan"
+  },
+  "No key saved": {
+    "zh": "尚未保存 key",
+    "ms": "Tiada kunci disimpan"
+  },
+  "Enter a key first.": {
+    "zh": "请先输入 key。",
+    "ms": "Masukkan kunci dahulu."
+  },
+  "Saved only on this computer, in cloud-api-key.txt.": {
+    "zh": "只保存在这台电脑上的 cloud-api-key.txt 文件中。",
+    "ms": "Disimpan hanya pada komputer ini, dalam cloud-api-key.txt."
+  },
+  "API key must be 8–200 letters, digits, dots, dashes or underscores.": {
+    "zh": "API key 必须是 8–200 个字母、数字、点、连字符或下划线。",
+    "ms": "Kunci API mesti 8–200 huruf, digit, titik, sengkang atau garis bawah."
+  },
+  "Wait for the running conversation to finish before changing the API key.": {
+    "zh": "请等当前对话结束后再修改 API key。",
+    "ms": "Tunggu perbualan yang sedang berjalan selesai sebelum menukar kunci API."
+  },
+  "No language model: click “API key” below and enter your DeepSeek or Claude API key, or install the local model (LOCAL-SETUP.txt). The research workspace works without one.": {
+    "zh": "没有可用的语言模型：请点击下方的“API key”，填入你的 DeepSeek 或 Claude API key；或者安装本地模型（见 LOCAL-SETUP.txt）。研究工作台不需要模型也能使用。",
+    "ms": "Tiada model bahasa: klik “API key” di bawah dan masukkan kunci API DeepSeek atau Claude anda, atau pasang model tempatan (LOCAL-SETUP.txt). Ruang kerja penyelidikan berfungsi tanpanya."
+  },
+  "DeepSeek or Claude API key": {
+    "zh": "DeepSeek 或 Claude API key",
+    "ms": "Kunci API DeepSeek atau Claude"
+  },
+  "Claude keys start with sk-ant-; other keys are used with DeepSeek.": {
+    "zh": "以 sk-ant- 开头的是 Claude key；其他 key 会按 DeepSeek 使用。",
+    "ms": "Kunci Claude bermula dengan sk-ant-; kunci lain digunakan dengan DeepSeek."
+  },
+  "Cloud model refused the request (HTTP 401). Check the API key and account balance.": {
+    "zh": "云端模型拒绝了请求（HTTP 401）。请检查 API key 和账户余额。",
+    "ms": "Model awan menolak permintaan (HTTP 401). Semak kunci API dan baki akaun."
+  },
+  "Report · HTML (print to PDF)": {
+    "zh": "报告 · HTML（可打印为 PDF）",
+    "ms": "Laporan · HTML (boleh dicetak ke PDF)"
+  },
+  "MAP WORKFLOW": {
+    "zh": "地图工作流",
+    "ms": "ALIRAN KERJA PETA"
+  }
+}
