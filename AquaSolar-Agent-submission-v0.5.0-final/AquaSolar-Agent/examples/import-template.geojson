@@ -1,5 +1,0 @@
-{
-  "type": "FeatureCollection",
-  "description": "Empty import template. Add real licensed Polygon/MultiPolygon features with id, source, license and optional evidence-backed eligibility fields. No synthetic measured values are provided.",
-  "features": []
-}
