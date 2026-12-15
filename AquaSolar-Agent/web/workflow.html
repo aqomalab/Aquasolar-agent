@@ -1,0 +1,22 @@
+<section class="panel map-workflow" aria-labelledby="workflow-title">
+ <div class="panel-head"><div><p class="eyebrow">REQUEST TO EVIDENCE</p><h2 id="workflow-title">Find water bodies from your request</h2></div><span class="pill">MAP WORKFLOW</span></div>
+ <ol class="workflow-steps"><li>Describe your task</li><li>Confirm the location</li><li>Select or draw water boundaries</li><li>Run and review conclusions</li></ol>
+ <label for="task-request">Describe the region and target capacity</label><textarea id="task-request" rows="2" placeholder="Find water bodies in Selangor for a 10 MWp floating solar project."></textarea>
+ <div class="fields"><div><label for="task-region">Location name override · optional</label><input id="task-region" placeholder="Selangor, Putrajaya, Hefei..."></div><div><label for="task-country">Search country</label><select id="task-country"><option value="Malaysia">Malaysia</option><option value="China">China</option></select></div></div>
+ <div class="actions"><button type="button" class="primary" id="plan-task">Interpret request and locate</button><a id="google-region" class="secondary" target="_blank" rel="noopener noreferrer" hidden>Search Google Maps</a></div>
+ <p class="hint">Public map workflow: Nominatim locates places, OSM supplies mapped water boundaries. Google opens separately for reference; no Google data is automatically fetched.</p>
+ <p id="workflow-message" role="status" aria-live="polite"></p><div id="location-choices"></div>
+ <div id="map-stage" hidden>
+  <p class="notice">Confirm the location, then zoom or pan to a small search window. The map window is not the whole administrative region. Only region and explicit numeric capacity are parsed; review all other requested conditions yourself.</p>
+  <div class="actions"><button id="discover-map" type="button" class="primary">Search water bodies in this map</button><button id="draw-start" type="button" class="secondary">Draw a missing water boundary</button><button id="draw-undo" type="button" class="secondary" hidden>Undo vertex</button><button id="draw-cancel" type="button" class="secondary" hidden>Cancel drawing</button><button id="draw-finish" type="button" class="secondary" hidden>Finish and measure</button></div>
+  <p id="draw-message" class="hint">Click a water polygon or its checkbox to select it. Basemap is OpenStreetMap, not satellite imagery. Missing tiles do not prove that a lake is absent.</p>
+  <div id="discovery-map" aria-label="Interactive water boundary map" data-original></div>
+  <p class="hint"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors · ODbL 1.0</a> · <a href="https://www.openstreetmap.org/fixthemap" target="_blank" rel="noopener noreferrer">Report a map issue</a></p>
+  <div id="manual-fields" class="fields" hidden><div><label for="draw-name">Name for the drawn water body</label><input id="draw-name" placeholder="Water body name"></div><div><label for="draw-evidence">Boundary evidence or observation note</label><input id="draw-evidence" placeholder="Describe how you identified the shoreline; note uncertainty."></div></div>
+  <p class="hint">Area uses the full polygon, not the search rectangle. Drawn outlines are unverified estimates. Use GeoJSON import for islands, holes or complex multipolygons. Preview capacity uses the current scenario assumptions; it is not legal or engineering suitability.</p>
+  <div id="water-choices"></div>
+  <label class="check"><input id="boundary-confirm" type="checkbox">I have checked the selected water boundaries. This confirms geometry only, not permits, ecology, engineering or grid suitability.</label>
+  <button id="apply-water" type="button" class="primary">Use selected boundaries for assessment</button>
+  <p class="hint">After applying, review the assumptions below and select Run assessment. Energy is calculated from complete hourly weather, never from area alone.</p>
+ </div>
+</section>
